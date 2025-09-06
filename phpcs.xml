@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<ruleset name="Project Standards">
+  <file>app</file>
+  <exclude-pattern>vendor/*</exclude-pattern>
+
+  <rule ref="PSR12"/>
+  <!-- Apaga la regla específica del comentario de clase -->
+  <exclude name="Squiz.Commenting.ClassComment"/>
+  <!-- En algunos setups puede ser PEAR en lugar de Squiz: -->
+  <!-- <exclude name="PEAR.Commenting.ClassComment"/> -->
+  <!-- Apaga la regla de indentación -->
+  <exclude name="Generic.WhiteSpace.ScopeIndent"/>
+  <!-- por si tu estándar usa el de Squiz -->
+  <exclude name="Squiz.WhiteSpace.ScopeIndent"/>
+</ruleset>
